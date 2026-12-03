@@ -1,0 +1,103 @@
+body{
+  font-family: "Tangerine", cursive;
+  text-align:center;
+  background-image: url(bgPhoto.png);
+  color:white;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+h1{
+  font-size: 4rem;
+}
+
+.score-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.9rem;
+}
+
+h3{
+   font-size: 2rem;
+}
+
+.btn-container{
+  display: flex;
+ justify-content: center; 
+}
+ 
+.btn{
+  height:200px;
+  width:200px;
+  border:5px solid black;
+  border-radius:20%;
+  margin:2.5rem;
+  box-shadow:1px 1px 8px black;
+  transition: 0.2s ease-in;
+  cursor:pointer;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+    box-shadow: 0px 0px 3px black;
+}
+
+.red{
+   background-color:#e84375;
+}
+
+.yellow{
+  background-color:#ff982f;
+}
+
+.green{
+   background-color:#28a9c7;
+}
+.purple{
+   background-color:#6f83f7;
+}
+.flash{
+  background-color: white;
+}
+.userflash{
+  background-color: green;
+}
+
+#restart{
+  font-family: Georgia;
+  background-color: red;
+  color:white;
+  height:30px;
+  width:100px;
+  border:1px solid black;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+#restart:hover{
+  transform: scale(1.05);
+}
+#restart:active {
+  transform: scale(0.95);
+}
+
+.game-over{
+  background-color: red;
+  background-blend-mode: multiply;
+}
+
+@media (max-width:370px) {
+     .btn{
+         height:120px;
+         width:120px;
+         margin:1rem;
+     }
+}
