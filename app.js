@@ -19,7 +19,11 @@ function startGame(){
 }
 
 document.addEventListener('keypress',startGame);
-document.addEventListener('click',startGame);
+document.addEventListener('click',function(event){
+     if(!event.target.classList.contains('btn')){
+              startGame();
+     }
+});
 
 
 function gameFlash(btn){
@@ -54,7 +58,7 @@ function levelUp(){
 function checkAns(idx){
      if(userSeq[idx] == gameSeq[idx]){
            if(userSeq.length == gameSeq.length){
-              setTimeout(levelUp(),1000);
+              setTimeout(levelUp,500);
               currScore.innerText = `Current Score: ${level}`;
            }
      }else{
