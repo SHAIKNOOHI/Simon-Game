@@ -10,13 +10,17 @@ let highScore = 0;
 
 let started = false;
 
-document.addEventListener('keypress',function(){
-     if(started == false){
+function startGame(){
+     if (started == false) {
         console.log('game started');
         started = true;
         levelUp();
-     }
-});
+    }
+}
+
+document.addEventListener('keypress',startGame);
+document.addEventListener('click',startGame);
+
 
 function gameFlash(btn){
      btn.classList.add('flash');
